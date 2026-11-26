@@ -1,5 +1,7 @@
 # ps5-llama-cluster
 
+Please note: I have halted development on this project as I no longer have two ps5's with me. See https://github.com/fragtion/ps5-llama for my continued work on a single ps5 console.
+
 **Jailbroken PlayStation 5 consoles as LLM servers: one on its own, or two running one 27B LLM
 together.** Each PS5 runs Ubuntu natively (via [ps5-linux](https://github.com/ps5-linux)). Pooled,
 llama.cpp's RPC backend splits the model's layers across both GPUs over gigabit ethernet, and the
